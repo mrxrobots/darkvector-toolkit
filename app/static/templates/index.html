@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DarkVector — Web Security Toolkit</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="grid-bg"></div>
+
+  <div class="container">
+    <header>
+      <div class="logo">
+        DARK<span class="white">VECTOR</span>
+        <span class="tagline">WEB SECURITY TOOLKIT v1.0</span>
+      </div>
+      <div class="status">
+        <span class="dot"></span> AI ENGINE ONLINE
+      </div>
+    </header>
+
+    <!-- Module Tabs -->
+    <nav class="tabs">
+      <button class="tab active" data-module="recon">⬡ RECON</button>
+      <button class="tab" data-module="analyzer">⬡ ANALYZER</button>
+      <button class="tab" data-module="reporter">⬡ REPORTER</button>
+      <button class="tab" data-module="ctf">⬡ CTF SOLVER</button>
+    </nav>
+
+    <!-- Module Panel -->
+    <div class="panel">
+      <div class="panel-header">
+        <span class="pulse-dot"></span>
+        <span class="panel-title" id="panel-title">RECON ASSISTANT</span>
+      </div>
+
+      <textarea
+        id="user-input"
+        placeholder="Enter a domain or target (e.g. target.com)&#10;&#10;AI will analyze attack surface, subdomains, endpoints, and top attack vectors..."
+      ></textarea>
+
+      <button id="run-btn" onclick="runModule()">[ RUN MODULE ]</button>
+    </div>
+
+    <!-- Error -->
+    <div id="error-box" class="error-box hidden"></div>
+
+    <!-- Output -->
+    <div id="output-box" class="output-box hidden">
+      <div class="output-header">◈ DARKVECTOR AI OUTPUT</div>
+      <div id="output-content"></div>
+    </div>
+
+    <footer>
+      <span>DARKVECTOR TOOLKIT // FOR AUTHORIZED TESTING ONLY</span>
+      <span>BUILT FOR BUG BOUNTY &amp; CTF</span>
+    </footer>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
